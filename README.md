@@ -24,7 +24,7 @@ jupyter lab      # 또는 jupyter notebook, VS Code
 ```
 
 ## 장별 노트북
-교재는 2026-11 개정에서 4부 12장(기초수학과 PyTorch → 컴퓨터 비전 → 자연어 처리 → 영상과 언어의 융합과 실전)으로 재편되었습니다. 1장(기초수학)과 10장(멀티모달)은 노트북을 준비 중입니다.
+교재는 2026-11 개정에서 4부 12장(기초수학과 PyTorch → 컴퓨터 비전 → 자연어 처리 → 영상과 언어의 융합과 실전)으로 재편되었습니다. 1장(기초수학)은 손계산 위주라 노트북을 준비 중입니다.
 
 | 장 | 실습 노트북 | Colab |
 |---:|---|---|
@@ -36,6 +36,7 @@ jupyter lab      # 또는 jupyter notebook, VS Code
 | 7 | [NLP와 트랜스포머 기초](notebooks/%EC%8B%A4%EC%8A%B5_07_NLP%EC%99%80_%ED%8A%B8%EB%9E%9C%EC%8A%A4%ED%8F%AC%EB%A8%B8_%EA%B8%B0%EC%B4%88.ipynb) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/2038prob/defense-ai-textbook-code/blob/main/notebooks/%EC%8B%A4%EC%8A%B5_07_NLP%EC%99%80_%ED%8A%B8%EB%9E%9C%EC%8A%A4%ED%8F%AC%EB%A8%B8_%EA%B8%B0%EC%B4%88.ipynb) |
 | 8 | [대형 언어 모델(LLM) 활용](notebooks/%EC%8B%A4%EC%8A%B5_08_%EB%8C%80%ED%98%95_%EC%96%B8%EC%96%B4_%EB%AA%A8%EB%8D%B8_LLM_%ED%99%9C%EC%9A%A9.ipynb) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/2038prob/defense-ai-textbook-code/blob/main/notebooks/%EC%8B%A4%EC%8A%B5_08_%EB%8C%80%ED%98%95_%EC%96%B8%EC%96%B4_%EB%AA%A8%EB%8D%B8_LLM_%ED%99%9C%EC%9A%A9.ipynb) |
 | 9 | [생성 모델](notebooks/%EC%8B%A4%EC%8A%B5_09_%EC%83%9D%EC%84%B1_%EB%AA%A8%EB%8D%B8.ipynb) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/2038prob/defense-ai-textbook-code/blob/main/notebooks/%EC%8B%A4%EC%8A%B5_09_%EC%83%9D%EC%84%B1_%EB%AA%A8%EB%8D%B8.ipynb) |
+| 10 | [멀티모달: 이미지와 언어](notebooks/%EC%8B%A4%EC%8A%B5_10_%EB%A9%80%ED%8B%B0%EB%AA%A8%EB%8B%AC_%EC%9D%B4%EB%AF%B8%EC%A7%80%EC%99%80_%EC%96%B8%EC%96%B4.ipynb) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/2038prob/defense-ai-textbook-code/blob/main/notebooks/%EC%8B%A4%EC%8A%B5_10_%EB%A9%80%ED%8B%B0%EB%AA%A8%EB%8B%AC_%EC%9D%B4%EB%AF%B8%EC%A7%80%EC%99%80_%EC%96%B8%EC%96%B4.ipynb) |
 | 11 | [모델 최적화와 실전 배포](notebooks/%EC%8B%A4%EC%8A%B5_11_%EB%AA%A8%EB%8D%B8_%EC%B5%9C%EC%A0%81%ED%99%94%EC%99%80_%EC%8B%A4%EC%A0%84_%EB%B0%B0%ED%8F%AC.ipynb) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/2038prob/defense-ai-textbook-code/blob/main/notebooks/%EC%8B%A4%EC%8A%B5_11_%EB%AA%A8%EB%8D%B8_%EC%B5%9C%EC%A0%81%ED%99%94%EC%99%80_%EC%8B%A4%EC%A0%84_%EB%B0%B0%ED%8F%AC.ipynb) |
 | 12 | [종합 프로젝트 가이드](notebooks/%EC%8B%A4%EC%8A%B5_12_%EC%A2%85%ED%95%A9_%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8_%EA%B0%80%EC%9D%B4%EB%93%9C.ipynb) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/2038prob/defense-ai-textbook-code/blob/main/notebooks/%EC%8B%A4%EC%8A%B5_12_%EC%A2%85%ED%95%A9_%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8_%EA%B0%80%EC%9D%B4%EB%93%9C.ipynb) |
 | 부록 A | [참조 자료 종합 가이드](notebooks/%EC%8B%A4%EC%8A%B5_A_%EC%B0%B8%EC%A1%B0_%EC%9E%90%EB%A3%8C_%EC%A2%85%ED%95%A9_%EA%B0%80%EC%9D%B4%EB%93%9C.ipynb) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/2038prob/defense-ai-textbook-code/blob/main/notebooks/%EC%8B%A4%EC%8A%B5_A_%EC%B0%B8%EC%A1%B0_%EC%9E%90%EB%A3%8C_%EC%A2%85%ED%95%A9_%EA%B0%80%EC%9D%B4%EB%93%9C.ipynb) |
