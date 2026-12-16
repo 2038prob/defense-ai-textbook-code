@@ -1,11 +1,11 @@
-# 국방 인공지능 — 실습 코드
+# 인공지능 응용 — 실습 코드
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/2038prob/defense-ai-textbook-code/blob/main/notebooks/%EC%8B%A4%EC%8A%B5_02_PyTorch_%EA%B8%B0%EC%B4%88.ipynb)
 ![license](https://img.shields.io/badge/license-MIT-green)
 ![python](https://img.shields.io/badge/python-3.9%2B-blue)
 ![pytorch](https://img.shields.io/badge/PyTorch-2.x-ee4c2c)
 
-교재 **「데이터·모델·학습이론으로 배우는 국방 인공지능」**(권현·이준·맹주본·이태훈)의 실습 코드 저장소입니다.
+교재 **「데이터, 모델, 학습이론으로 배우는 인공지능 응용」**(권현·이준·맹주본·이태훈)의 실습 코드 저장소입니다.
 본문의 파이썬 예제·실습을 **장별 Jupyter 노트북**으로 정리했으며, 각 노트북은 클릭 한 번으로 Google
 Colab에서 바로 실행할 수 있습니다.
 
@@ -70,4 +70,4 @@ jupyter lab      # 또는 jupyter notebook, VS Code
 코드는 [MIT License](LICENSE)로 배포합니다. 교재 본문·그림의 저작권은 별도이며 저자에게 있습니다.
 
 ---
-교재: 「국방 인공지능」  ·  저장소: https://github.com/2038prob/defense-ai-textbook-code
+교재: 「인공지능 응용」  ·  저장소: https://github.com/2038prob/defense-ai-textbook-code
