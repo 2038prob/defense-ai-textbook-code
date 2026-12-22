@@ -2,7 +2,7 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/2038prob/defense-ai-textbook-code/blob/main/notebooks/%EC%8B%A4%EC%8A%B5_02_PyTorch_%EA%B8%B0%EC%B4%88.ipynb)
 ![license](https://img.shields.io/badge/license-MIT-green)
-![python](https://img.shields.io/badge/python-3.9%2B-blue)
+![python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![pytorch](https://img.shields.io/badge/PyTorch-2.x-ee4c2c)
 
 교재 **「데이터, 모델, 학습이론으로 배우는 인공지능 응용」**(권현·이준·맹주본·이태훈)의 실습 코드 저장소입니다.
